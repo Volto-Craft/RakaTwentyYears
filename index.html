@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<script src="js/gate.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The House of Twenty Years</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Pixelify+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/ui.css">
+</head><body>
+<canvas id="g"></canvas><canvas id="g2"></canvas>
+<div id="rot">Putar perangkat ke mode landscape<br>untuk bermain.<br>Rotate your device to landscape.</div>
+<div id="menu" class="pn on"><canvas id="bg"></canvas>
+<h1>The House of Twenty Years</h1><p class="sub2" id="mn">Raka went in at six. He is twenty-six now.</p>
+<button id="nw">New Game</button><button id="co">Continue</button><button id="se">Settings</button><button id="me">Ending Journal</button><button id="fm" class="fsb" aria-label="Fullscreen"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#f2ead6" stroke-width="2"><path d="M1 6V1h5M12 1h5v5M17 12v5h-5M6 17H1v-5"/></svg></button><button id="ma" class="acb">Account: Guest</button><button id="cr">Credits</button><button id="qt">Quit</button>
+<div class="dev">Developed By: Voltocraft</div></div>
+<div id="cd" class="pn" style="background:#0e1514"><h2>Credits</h2><p>Design, code and story: Voltocraft<br>Audio: generated live with Web Audio<br>3D: Three.js r128 (MIT)</p><p>Developed By: Voltocraft</p><button data-b="1">Back</button></div>
+<div id="sp" class="pn" style="background:#0e1514ee"><h2>Settings</h2>
+<label>Graphics <select id="cq"><option value="0">Low (potato phone)</option><option value="1">Medium</option><option value="2">High</option></select></label>
+<label><input type="checkbox" id="cs"> Subtitles</label><label><input type="checkbox" id="cf"> Reduced effects</label><label><input type="checkbox" id="c2"> 2D top-down mode</label><label><input type="checkbox" id="ca"> Auto-advance story intro</label><label><input type="checkbox" id="c3"> 3D story intro</label><label>Character name <input type="text" id="cn" maxlength="16" autocomplete="off" spellcheck="false"></label><label>Ambient drone <input type="checkbox" id="cdr"></label>
+<label>Volume <input type="range" id="cv" min="0" max="1" step=".05"></label><button data-b="1">Back</button></div>
+<div id="ps" class="pn" style="background:#000b"><h2>Paused</h2><button id="rs">Resume</button><button id="jb">Journal</button><button id="sv">Save</button><button id="ps2">Settings</button><button id="fp">Fullscreen</button><button id="pa" hidden>Admin</button><button id="tt">Return to Title</button></div>
+<div id="jr" class="pn"><h2>Bag</h2><div id="jt"></div><button id="jc">Close</button></div>
+<div id="en" class="pn"><h2 id="et"></h2><p id="ex"></p><button id="eb2">Ending Journal</button><button id="eb">Return to Title</button></div>
+<div id="ch" class="pn" style="background:#000d"><h2>The hat</h2><p>The Final Record is finished. A hat hangs on a peg beside it, waiting for a head.</p><button id="cha">Refuse the hat</button><button id="chb">Put it on</button><p id="cdn" hidden></p><button id="chc" hidden>Write the ending yourself</button><button id="chd" hidden>Play the default Archivist ending</button></div>
+<div id="aw" class="pn" style="background:#000e"><h2>Write the ending</h2><p id="awi">Write how the story ends, in your own words. It is saved to your Ending Journal.</p><textarea id="awt" maxlength="1000" rows="8" placeholder="Raka sets the pen down and keeps writing..." spellcheck="true"></textarea><div id="awc">0 / 1000</div><p id="awm"></p><button id="aws">Save ending</button><button id="awy" hidden>Yes, save and finish</button><button id="awk" hidden>Keep editing</button><button id="awb">Back</button></div>
+<div id="ej" class="pn" style="background:#000e"><h2>Ending Journal</h2><div id="ejt"></div><button data-b="1">Back</button></div>
+<div id="ac" class="pn" style="background:#000d"><h2>Account</h2><p id="as">Playing as guest</p><input type="text" id="au" maxlength="16" placeholder="Username" autocomplete="username" spellcheck="false"><input type="password" id="ap" maxlength="32" placeholder="Password" autocomplete="current-password"><button id="al">Sign in</button><button id="ar">Create account</button><button id="arp">Reset password</button><button id="arc" hidden>Confirm new password</button><button id="arx" hidden>Cancel</button><button id="ao" hidden>Sign out</button><button id="aa" hidden>Admin panel</button><p id="am"></p><button data-b="1">Back</button></div>
+<div id="ad" class="pn" style="background:#000d"><h2>Admin panel</h2><label>Invincible <input type="checkbox" id="ag"></label><label>Infinite stamina <input type="checkbox" id="as2"></label><label>Always show Caretaker on map <input type="checkbox" id="av"></label><button id="ac1">Spawn demon card</button><button id="ac2">Restore composure and stamina</button><button id="ac4">Trigger PLN outage</button><button id="ac3">Wipe this account save</button><button id="acb">Close</button></div>
+<div id="np" class="pn" style="background:#000d"><h2>Name your character</h2><p>This name appears throughout the story.</p><input type="text" id="ni" maxlength="16" autocomplete="off" spellcheck="false" placeholder="Raka"><button id="nok">Begin</button><button id="nbk">Back</button></div>
+<div id="kp" class="pn" style="background:#000d"><h2>Music box lock</h2><p>Engraved: OPEN ME WITH THE YEAR THIS HOUSE WAS BORN.</p><p style="font-size:.85rem;opacity:.8">Hint: a brass plaque in the Entrance Hall tells when the house was built. The photographs are for the study safe, not this lock.</p><div id="kd">----</div><div id="kg"></div><button id="kc">Close</button></div>
+<div id="intro" class="pn"><canvas id="ic"></canvas><canvas id="ic3"></canvas><div id="itl">THE HOUSE OF TWENTY YEARS</div><div id="it"></div><button id="isk">Skip</button><button id="ibk">&#9664; Back</button><button id="inx">Next &#9654;</button></div>
+<div id="hud"><div id="st"><div id="sb"></div></div><div id="hp"></div><div id="rm"></div><canvas id="mm" width="90" height="120"></canvas><div id="ob"></div><div id="pr"></div><div id="sub"></div><div id="vg"></div><button id="fh" class="fsb" aria-label="Fullscreen"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#f2ead6" stroke-width="2"><path d="M1 6V1h5M12 1h5v5M17 12v5h-5M6 17H1v-5"/></svg></button><button id="hh" class="fsb" hidden>HL</button><div id="fl"></div>
+<div class="tc" id="js"><div id="kn"></div></div><div class="tc" id="sw"></div>
+<button class="tc tb" id="bE">Use</button><button class="tc tb" id="bR">Run</button><button class="tc tb" id="bC">Crouch</button><button class="tc tb" id="bI">Bag</button><button class="tc tb" id="bT">Throw</button><button class="tc tb" id="bL">Light</button></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/core/config-akun.js"></script>
+<script src="js/core/audio.js"></script>
+<script src="js/world/data.js"></script>
+<script src="js/world/build.js"></script>
+<script src="js/game/state.js"></script>
+<script src="js/game/ai.js"></script>
+<script src="js/game/player.js"></script>
+<script src="js/ui/menu-bg.js"></script>
+<script src="js/ui/input.js"></script>
+<script src="js/ui/buttons.js"></script>
+<script src="js/account/wiring.js"></script>
+</body></html>
